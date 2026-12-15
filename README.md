@@ -50,6 +50,18 @@ Calculon/
 └── DEPLOY.md      # Deployment documentation
 ```
 
+## 📸 Screenshots
+
+### Homepage
+![Calculon Homepage](assets/calculon-home.png)
+
+### Interactive Question Practice
+![Question Interface](assets/calculon-question.png)
+
+### Learning Progress Dashboard
+![Progress Dashboard](assets/calculon-dashboard.png)
+
+
 ## 🌐 Live Application
 
 Try Calculon here:
