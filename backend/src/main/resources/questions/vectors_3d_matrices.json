@@ -726,15 +726,15 @@
               "correct": true
             },
             {
-              "text": "(x-y)(y-z)(z-x)",
+              "text": "(x-y)(y-z)(x-z)",
               "correct": false
             },
             {
-              "text": "(x-y)(x-z)(z-y)",
+              "text": "(x+y)(y+z)(z+x)",
               "correct": false
             },
             {
-              "text": "(y-x)(z-y)(z-x)",
+              "text": "(y-x)(z-x)(z+y)",
               "correct": false
             }
           ],
@@ -1587,7 +1587,7 @@
               "correct": false
             },
             {
-              "text": "λ³-14λ²",
+              "text": "λ²(λ+14)",
               "correct": false
             }
           ],
@@ -1934,7 +1934,7 @@
               "correct": false
             },
             {
-              "text": "x²-14x",
+              "text": "x(x+14)",
               "correct": false
             }
           ],

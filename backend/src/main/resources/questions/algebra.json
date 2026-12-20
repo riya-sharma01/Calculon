@@ -441,7 +441,7 @@
        "correct": false
       },
       {
-       "text": "-i - 1",
+       "text": "i - 1",
        "correct": false
       }
      ],
@@ -528,7 +528,7 @@
        "correct": false
       },
       {
-       "text": "-7i - 2",
+       "text": "-2 + 7i",
        "correct": false
       }
      ],
